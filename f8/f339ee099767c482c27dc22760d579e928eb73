@@ -1,0 +1,48 @@
+csrc/attention/attn_res_fwd/attn_res_fwd_common.h
+  h_9d0b4aaac98476 16,41-50,68-78
+csrc/attention/attn_res_fwd/attn_res_fwd_torch_adpt.h
+  h_9d0b4aaac98476 19-30
+csrc/attention/attn_res_fwd/op_host/attn_res_fwd_def.cpp
+  h_9d0b4aaac98476 7-8,26
+csrc/attention/attn_res_fwd/op_host/attn_res_fwd_tiling.cpp
+  h_9d0b4aaac98476 301,334,401-412
+csrc/attention/attn_res_fwd/op_host/op_api/aclnn_attn_res_fwd.cpp
+  h_9d0b4aaac98476 36,41-42,46,50,54-55,58,66,71,94,105-106,123,131-177
+csrc/attention/attn_res_fwd/op_host/op_api/aclnn_attn_res_fwd.h
+  h_9d0b4aaac98476 17-27
+csrc/attention/attn_res_fwd/op_kernel/arch22/attn_res_fwd_cooperative.h
+  h_9d0b4aaac98476 45-47,293-297,302-309,312-325,582
+csrc/attention/attn_res_fwd/op_kernel/arch22/attn_res_fwd_reload.h
+  h_9d0b4aaac98476 44,94-96,404-409,412,415,418-421,423-446,546
+csrc/attention/attn_res_fwd/op_kernel/arch22/attn_res_fwd_resident.h
+  h_9d0b4aaac98476 79-81,366-371,374,377,380-383,385-404,481
+csrc/attention/attn_res_fwd/op_kernel/arch22/attn_res_fwd_token_group.h
+  h_9d0b4aaac98476 41-43,238-239,242,247-254,258-275,531
+csrc/attention/attn_res_fwd/op_kernel/attn_res_fwd_apt.cpp
+  h_9d0b4aaac98476 34,48-53
+csrc/attention/attn_res_fwd/op_kernel/attn_res_fwd_tiling_data.h
+  h_9d0b4aaac98476 21
+csrc/torch_binding.cpp
+  h_9d0b4aaac98476 2947-2952
+csrc/torch_binding_meta.cpp
+  h_9d0b4aaac98476 145-156,1843
+tests/e2e/pull_request/two_card/ops/test_attn_res_fwd.py
+  h_9d0b4aaac98476 90-135
+vllm_ascend/device/hardware_profile.py
+  h_9d0b4aaac98476 84-85,474
+vllm_ascend/models/kimi_k3/kimi_k3.py
+  h_9d0b4aaac98476 359-362,494,498-515,938-940,945-947,990-993,1004-1010,1012,1055-1057,1395-1402,1411,1430-1436,1439,1447
+vllm_ascend/ops/fused_moe/fused_moe.py
+  h_9d0b4aaac98476 30,119,227-229,333-348
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6+huawei.3",
+  "base_commit_sha": "f8f339ee099767c482c27dc22760d579e928eb73",
+  "prompts": {},
+  "humans": {
+    "h_9d0b4aaac98476": {
+      "author": "liao (R) <l00940005@china.huawei.com>"
+    }
+  }
+}

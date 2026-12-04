@@ -1,0 +1,22 @@
+csrc/attention/attn_res_fwd/op_kernel/arch22/attn_res_fwd_cooperative.h
+  h_9d0b4aaac98476 294
+csrc/attention/attn_res_fwd/op_kernel/arch22/attn_res_fwd_reload.h
+  h_9d0b4aaac98476 47-82,441-456,465-469
+csrc/attention/attn_res_fwd/op_kernel/arch22/attn_res_fwd_resident.h
+  h_9d0b4aaac98476 367-378,387-391
+csrc/attention/attn_res_fwd/op_kernel/arch22/attn_res_fwd_token_group.h
+  h_9d0b4aaac98476 239
+vllm_ascend/models/kimi_k3/kimi_k3.py
+  h_9d0b4aaac98476 498,502-510
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6+huawei.3",
+  "base_commit_sha": "a91ea7640d055e1ae38b26c62d9e259999679e3c",
+  "prompts": {},
+  "humans": {
+    "h_9d0b4aaac98476": {
+      "author": "liao (R) <l00940005@china.huawei.com>"
+    }
+  }
+}

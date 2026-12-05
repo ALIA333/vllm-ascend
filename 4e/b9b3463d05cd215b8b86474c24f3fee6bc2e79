@@ -1,0 +1,16 @@
+tests/ut/models/test_kimi_k3_adapter.py
+  h_9d0b4aaac98476 281-330,784-830
+vllm_ascend/models/kimi_k3/kimi_k3.py
+  h_9d0b4aaac98476 502-504,512-515,527,1443
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6+huawei.3",
+  "base_commit_sha": "4eb9b3463d05cd215b8b86474c24f3fee6bc2e79",
+  "prompts": {},
+  "humans": {
+    "h_9d0b4aaac98476": {
+      "author": "liao (R) <l00940005@china.huawei.com>"
+    }
+  }
+}

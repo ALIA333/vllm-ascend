@@ -1,0 +1,29 @@
+release_notes/fragments/23429.yaml
+  s_7663d486dc9976::t_001e28a16abc73 1-5
+tests/e2e/nightly/single_node/ops/singlecard_ops/triton/test_kda_recoverssm_npu.py
+  s_7663d486dc9976::t_33e0c1866a9d6e 6,105,112,144-145,164-165,194,202-204,208,219,279-281,297-312,328,475,508,517,571,601-602,613-615,632,637-652,655,684,700-701,709-711,739,755-756,765,797-803,806-808,856-857,860-862,913-914,944-946,956-971,976-978,1245-1246,1259-1264,1275,1391
+tests/ut/ops/test_kimi_kda_recoverssm.py
+  s_7663d486dc9976::t_a3ba54a4c8a97a 30-33,63-66,130-131
+vllm_ascend/ops/kda_recoverssm_records.py
+  s_7663d486dc9976::t_9ca697642df47b 14-15
+vllm_ascend/ops/triton/docs/kda_recoverssm.md
+  s_7663d486dc9976::t_68700b7ab127f9 27-30,79,84-85,102,162-170
+vllm_ascend/ops/triton/kda/recoverssm.py
+  s_7663d486dc9976::t_304b6c3a5453d8 114-115,233-235,297-299,325-326,329-333,339-343,388-389,442-443,449-450,527,531,533,552-554,705-708,842-843
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6+huawei.3",
+  "base_commit_sha": "dccc76ce2af8059756c5a5141c1090165e090529",
+  "prompts": {},
+  "sessions": {
+    "s_7663d486dc9976": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23aad-99fb-74e0-9eae-4d86e9d7af0a",
+        "model": "unknown"
+      },
+      "human_author": "liao (R) <l00940005@china.huawei.com>"
+    }
+  }
+}

@@ -1,0 +1,72 @@
+csrc/attention/attn_res_fwd/attn_res_fwd_common.h
+  h_9d0b4aaac98476 7,12-13,18,20,43-53,70,73-74,76,81
+csrc/attention/attn_res_fwd/attn_res_fwd_expert_check.h
+  h_9d0b4aaac98476 1-15
+csrc/attention/attn_res_fwd/attn_res_fwd_torch_adpt.h
+  h_9d0b4aaac98476 19,23,25,27
+csrc/attention/attn_res_fwd/op_host/CMakeLists.txt
+  h_9d0b4aaac98476 18-19,21-25
+csrc/attention/attn_res_fwd/op_host/attn_res_fwd_def.cpp
+  h_9d0b4aaac98476 4-5,7-8,12-20,35-36,39-48,51-52,54
+csrc/attention/attn_res_fwd/op_host/attn_res_fwd_infershape.cpp
+  h_9d0b4aaac98476 7,11-13,16,18-21,24-25
+csrc/attention/attn_res_fwd/op_host/attn_res_fwd_tiling.cpp
+  h_9d0b4aaac98476 92-93,95-96,98,100,102,111-120,300,314,318,326,349,356,433
+csrc/attention/attn_res_fwd/op_host/attn_res_fwd_tiling.h
+  h_9d0b4aaac98476 60-62,65,67,69
+csrc/attention/attn_res_fwd/op_host/attn_res_fwd_tiling_register.cpp
+  h_9d0b4aaac98476 8-37,39,47
+csrc/attention/attn_res_fwd/op_host/op_api/aclnn_attn_res_fwd.cpp
+  h_9d0b4aaac98476 3,30-86,90,99,103,107-123,128,139,143-146,166-168,178-180,183-191,194-195,206-214,235-244,252,257-261
+csrc/attention/attn_res_fwd/op_host/op_api/aclnn_attn_res_fwd.h
+  h_9d0b4aaac98476 23
+csrc/attention/attn_res_fwd/op_kernel/arch22/attn_res_fwd_cooperative.h
+  h_9d0b4aaac98476 15,45-46,293-294,566
+csrc/attention/attn_res_fwd/op_kernel/arch22/attn_res_fwd_reload.h
+  h_9d0b4aaac98476 47-54,91,138-139,448-449,576
+csrc/attention/attn_res_fwd/op_kernel/arch22/attn_res_fwd_resident.h
+  h_9d0b4aaac98476 32,79-80,366-367,467
+csrc/attention/attn_res_fwd/op_kernel/arch22/attn_res_fwd_token_group.h
+  h_9d0b4aaac98476 14,41-42,238-239,515
+csrc/attention/attn_res_fwd/op_kernel/arch35/attn_res_fwd_cooperative.h
+  h_9d0b4aaac98476 16,46-48,287-288,290-300,524
+csrc/attention/attn_res_fwd/op_kernel/arch35/attn_res_fwd_regbase_common.h
+  h_9d0b4aaac98476 56,73-77
+csrc/attention/attn_res_fwd/op_kernel/arch35/attn_res_fwd_reload.h
+  h_9d0b4aaac98476 46,49-104,151-153,440-444,446-451,522
+csrc/attention/attn_res_fwd/op_kernel/arch35/attn_res_fwd_resident.h
+  h_9d0b4aaac98476 34,81-83,357-361,363-368,439
+csrc/attention/attn_res_fwd/op_kernel/arch35/attn_res_fwd_token_group.h
+  h_9d0b4aaac98476 15,42-44,220-221,223-233,439
+csrc/attention/attn_res_fwd/op_kernel/attn_res_fwd_apt.cpp
+  h_9d0b4aaac98476 34
+csrc/attention/attn_res_fwd/op_kernel/attn_res_fwd_with_expert_add_apt.cpp
+  h_9d0b4aaac98476 1-86
+csrc/cmake/func.cmake
+  h_9d0b4aaac98476 504-506,619-620
+csrc/torch_binding.cpp
+  h_9d0b4aaac98476 2951
+csrc/torch_binding_meta.cpp
+  h_9d0b4aaac98476 9,146,148-150,152-160
+release_notes/fragments/24535.yaml
+  h_9d0b4aaac98476 4
+tests/e2e/pull_request/two_card/ops/test_attn_res_fwd.py
+  h_9d0b4aaac98476 10-15,98,100-108,111,117,121-122,127-128,132,135,141,145-199
+vllm_ascend/device/hardware_profile.py
+  h_9d0b4aaac98476 531
+vllm_ascend/models/kimi_k3/kimi_k3.py
+  h_9d0b4aaac98476 32-33,101,506-507,509-527,541-547,549,551-570,1059-1072,1074-1076,1454
+vllm_ascend/ops/fused_moe/fused_moe.py
+  h_9d0b4aaac98476 215
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6+huawei.3",
+  "base_commit_sha": "214e6353a20b0731e657ef1dbf71e4b4a0048544",
+  "prompts": {},
+  "humans": {
+    "h_9d0b4aaac98476": {
+      "author": "liao (R) <l00940005@china.huawei.com>"
+    }
+  }
+}

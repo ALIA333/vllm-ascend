@@ -1,0 +1,19 @@
+vllm_ascend/ops/triton/pad_rows.py
+  s_7663d486dc9976::t_6fc5a2e1692209 25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6+huawei.3",
+  "base_commit_sha": "81b50ee91ea8ec18b51929ab5fff7ee4b57df1ab",
+  "prompts": {},
+  "sessions": {
+    "s_7663d486dc9976": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23aad-99fb-74e0-9eae-4d86e9d7af0a",
+        "model": "unknown"
+      },
+      "human_author": "liao (R) <l00940005@china.huawei.com>"
+    }
+  }
+}

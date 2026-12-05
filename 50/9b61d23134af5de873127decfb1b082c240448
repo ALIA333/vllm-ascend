@@ -1,0 +1,55 @@
+csrc/attention/attn_res_fwd/attn_res_fwd_common.h
+  s_7663d486dc9976::t_36f104eccc672e 16,41-50,68-78
+csrc/attention/attn_res_fwd/attn_res_fwd_torch_adpt.h
+  s_7663d486dc9976::t_4438c8d5c20531 19-30
+csrc/attention/attn_res_fwd/op_host/attn_res_fwd_def.cpp
+  s_7663d486dc9976::t_1ea86be4a5a268 7-8,26
+csrc/attention/attn_res_fwd/op_host/attn_res_fwd_tiling.cpp
+  s_7663d486dc9976::t_0d7c584efa2bed 301,334,401-412
+csrc/attention/attn_res_fwd/op_host/op_api/aclnn_attn_res_fwd.cpp
+  s_7663d486dc9976::t_70457f2613ad9f 36,41-42,46,50,54-55,58,66,71,94,105-106,123,131-177
+csrc/attention/attn_res_fwd/op_host/op_api/aclnn_attn_res_fwd.h
+  s_7663d486dc9976::t_07385dfd846992 17-27
+csrc/attention/attn_res_fwd/op_kernel/arch22/attn_res_fwd_cooperative.h
+  s_7663d486dc9976::t_cdfbe039ebcf61 45-47,293-294,296-309,566
+csrc/attention/attn_res_fwd/op_kernel/arch22/attn_res_fwd_reload.h
+  s_7663d486dc9976::t_58f705f18164b4 44,47-82,130-132,440-445,465-469,568
+csrc/attention/attn_res_fwd/op_kernel/arch22/attn_res_fwd_resident.h
+  s_7663d486dc9976::t_7324631a4d503d 79-81,366-371,387-391,467
+csrc/attention/attn_res_fwd/op_kernel/arch22/attn_res_fwd_token_group.h
+  s_7663d486dc9976::t_c261b3d252d903 41-43,238-239,242-259,515
+csrc/attention/attn_res_fwd/op_kernel/attn_res_fwd_apt.cpp
+  s_7663d486dc9976::t_ee8bdede9387ac 34,48-53
+csrc/attention/attn_res_fwd/op_kernel/attn_res_fwd_tiling_data.h
+  s_7663d486dc9976::t_152f86a9509b9b 21
+csrc/torch_binding.cpp
+  s_7663d486dc9976::t_2cb4d10bbdbc61 2947-2952
+csrc/torch_binding_meta.cpp
+  s_7663d486dc9976::t_1d4fdc9e729d8a 145-156,1843
+release_notes/fragments/24535.yaml
+  s_7663d486dc9976::t_085bd3be6f874a 1-4
+tests/e2e/pull_request/two_card/ops/test_attn_res_fwd.py
+  s_7663d486dc9976::t_d8a9a826d4e3e8 90-135
+vllm_ascend/device/hardware_profile.py
+  s_7663d486dc9976::t_f6edd8eca0994e 84-85,474
+vllm_ascend/models/kimi_k3/kimi_k3.py
+  s_7663d486dc9976::t_a68d857c551e3b 364-367,499,503-507,511,513-515,938-940,945-947,990-993,1004-1010,1012,1055-1057,1395-1402,1411,1430-1436,1439,1447
+vllm_ascend/ops/fused_moe/fused_moe.py
+  s_7663d486dc9976::t_bd545a83594256 29,117,217-219,325-340
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6+huawei.3",
+  "base_commit_sha": "509b61d23134af5de873127decfb1b082c240448",
+  "prompts": {},
+  "sessions": {
+    "s_7663d486dc9976": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23aad-99fb-74e0-9eae-4d86e9d7af0a",
+        "model": "unknown"
+      },
+      "human_author": "liao (R) <l00940005@china.huawei.com>"
+    }
+  }
+}

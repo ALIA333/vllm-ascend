@@ -1,0 +1,14 @@
+csrc/attention/attn_res_fwd/op_host/attn_res_fwd_tiling_register.cpp
+  h_9d0b4aaac98476 4-5,18-29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6+huawei.3",
+  "base_commit_sha": "e2c7fffdf28f73d70cfa9af948f01c4a766ad5b0",
+  "prompts": {},
+  "humans": {
+    "h_9d0b4aaac98476": {
+      "author": "liao (R) <l00940005@china.huawei.com>"
+    }
+  }
+}

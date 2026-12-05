@@ -1,0 +1,39 @@
+.github/workflows/scripts/estimated_times.yaml
+  s_7663d486dc9976::t_acb56f93f8b35d 135
+tests/e2e/nightly/single_node/ops/singlecard_ops/triton/test_pad_rows.py
+  s_7663d486dc9976::t_f16ed666375e3a 1-116
+tests/e2e/pull_request/two_card/test_output_row_padding.py
+  s_7663d486dc9976::t_c05f9c5438e46d 1-133
+tests/ut/attention/test_minimax_fa3.py
+  s_7663d486dc9976::t_9998c1e34bb303 571
+tests/ut/compilation/test_output_row_padding.py
+  s_7663d486dc9976::t_d2bddd0b0e4f5f 1-203
+vllm_ascend/compilation/graph_fusion_pass_manager.py
+  s_7663d486dc9976::t_04bf44a3151d79 23,81-85
+vllm_ascend/compilation/passes/output_row_padding.py
+  s_7663d486dc9976::t_5c4bd04433d78a 1-122
+vllm_ascend/ops/fused_moe/shared_experts.py
+  s_7663d486dc9976::t_0fbadb7dd94c32 50,848
+vllm_ascend/ops/triton/README.md
+  s_7663d486dc9976::t_e296d0d8a25735 117
+vllm_ascend/ops/triton/docs/pad_rows.md
+  s_7663d486dc9976::t_53f550b968432f 1-59
+vllm_ascend/ops/triton/pad_rows.py
+  s_7663d486dc9976::t_f95a6fc734847c 1-38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6+huawei.3",
+  "base_commit_sha": "0b281f6f646efdc82d5e2faea033b2759d6ed81d",
+  "prompts": {},
+  "sessions": {
+    "s_7663d486dc9976": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23aad-99fb-74e0-9eae-4d86e9d7af0a",
+        "model": "unknown"
+      },
+      "human_author": "liao (R) <l00940005@china.huawei.com>"
+    }
+  }
+}

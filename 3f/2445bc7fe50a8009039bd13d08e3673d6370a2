@@ -1,0 +1,20 @@
+tests/ut/device/test_hardware_profile.py
+  h_9d0b4aaac98476 80,109-110
+tests/ut/models/test_kimi_k3_adapter.py
+  h_9d0b4aaac98476 16-17,284-292,295,313-317,797-802,804,806,809-810,812-817,828-829,842-844
+vllm_ascend/device/hardware_profile.py
+  h_9d0b4aaac98476 215-216,535
+vllm_ascend/models/kimi_k3/kimi_k3.py
+  h_9d0b4aaac98476 102,515-520,1453-1456
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6+huawei.3",
+  "base_commit_sha": "3f2445bc7fe50a8009039bd13d08e3673d6370a2",
+  "prompts": {},
+  "humans": {
+    "h_9d0b4aaac98476": {
+      "author": "liao (R) <l00940005@china.huawei.com>"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+docs/source/user_guide/configuration/additional_config.md
+  h_9d0b4aaac98476 83-90
+tests/e2e/nightly/single_node/ops/singlecard_ops/test_kimi_kda_bfg_nz.py
+  h_9d0b4aaac98476 1-36
+tests/ut/device/test_hardware_profile.py
+  h_9d0b4aaac98476 76
+tests/ut/ops/test_kimi_kda.py
+  h_9d0b4aaac98476 14-15,22,26,36-85
+vllm_ascend/device/hardware_profile.py
+  h_9d0b4aaac98476 151-152,418
+vllm_ascend/ops/kimi_kda.py
+  h_9d0b4aaac98476 32,52,67-69,88-103,145-154
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6+huawei.3",
+  "base_commit_sha": "c1d7fcb0f0cdb9a489d340238b5ad71caac23784",
+  "prompts": {},
+  "humans": {
+    "h_9d0b4aaac98476": {
+      "author": "liao (R) <l00940005@china.huawei.com>"
+    }
+  }
+}

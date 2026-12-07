@@ -1,0 +1,22 @@
+tests/e2e/nightly/single_node/ops/singlecard_ops/triton/test_dcp_candidates.py
+  h_9d0b4aaac98476 107
+tests/ut/attention/test_sharded_indexer.py
+  h_9d0b4aaac98476 7,13-14,46-79
+vllm_ascend/device/hardware_profile.py
+  h_9d0b4aaac98476 350-352,462
+vllm_ascend/ops/triton/docs/sharded_indexer.md
+  h_9d0b4aaac98476 49
+vllm_ascend/ops/triton/sharded_indexer.py
+  h_9d0b4aaac98476 8,19,539-543
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6+huawei.3",
+  "base_commit_sha": "b9400cf0bf10e6103134a1ca404ce1314f8d85f3",
+  "prompts": {},
+  "humans": {
+    "h_9d0b4aaac98476": {
+      "author": "liao (R) <l00940005@china.huawei.com>"
+    }
+  }
+}

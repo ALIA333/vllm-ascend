@@ -1,0 +1,14 @@
+release_notes/fragments/24883.yaml
+  h_9d0b4aaac98476 1-6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6+huawei.3",
+  "base_commit_sha": "720f0b9daee208ed239558849991a6ed026177c5",
+  "prompts": {},
+  "humans": {
+    "h_9d0b4aaac98476": {
+      "author": "liao (R) <l00940005@china.huawei.com>"
+    }
+  }
+}

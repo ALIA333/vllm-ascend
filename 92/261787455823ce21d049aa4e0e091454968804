@@ -1,0 +1,16 @@
+tests/ut/ops/test_kimi_kda.py
+  h_9d0b4aaac98476 35,37-43,45-46,49,63,67,96-116
+vllm_ascend/ops/kimi_kda.py
+  h_9d0b4aaac98476 64,93,101-104,108-110,159,161
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6+huawei.3",
+  "base_commit_sha": "92261787455823ce21d049aa4e0e091454968804",
+  "prompts": {},
+  "humans": {
+    "h_9d0b4aaac98476": {
+      "author": "liao (R) <l00940005@china.huawei.com>"
+    }
+  }
+}

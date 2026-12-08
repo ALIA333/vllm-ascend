@@ -1,0 +1,28 @@
+tests/e2e/nightly/single_node/ops/singlecard_ops/test_kda_packed_conv.py
+  h_9d0b4aaac98476 12-16,19,22,26-29,32,58-59,67
+CMakeLists.txt
+  h_9d0b4aaac98476 225,227-229
+vllm_ascend/ops/kimi_kda.py
+  h_9d0b4aaac98476 541-549,553
+csrc/attention/kda_packed_conv/kernels.cmake
+  h_9d0b4aaac98476 4-11,14
+csrc/attention/kda_packed_conv/torch_adapter.cpp
+  h_9d0b4aaac98476 24,44-54,56,86,98
+vllm_ascend/device/hardware_profile.py
+  h_9d0b4aaac98476 157-158,426
+csrc/attention/kda_packed_conv/packed_conv1d.h
+  h_9d0b4aaac98476 8-10,38
+csrc/attention/kda_packed_conv/packed_conv1d.asc
+  h_9d0b4aaac98476 14-18,20-21,135-169,195,215-218,247,249,259,402,416-418,442,451-453,485,497-510,512,517
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6+huawei.3",
+  "base_commit_sha": "3669dba91f7a419ae3fe45cbfb83ef49929107b9",
+  "prompts": {},
+  "humans": {
+    "h_9d0b4aaac98476": {
+      "author": "liao (R) <l00940005@china.huawei.com>"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+CMakeLists.txt
+  h_9d0b4aaac98476 226
+csrc/attention/kda_packed_conv/kernels.cmake
+  h_9d0b4aaac98476 1-12
+csrc/attention/kda_packed_conv/packed_conv1d.asc
+  h_9d0b4aaac98476 1-467
+csrc/attention/kda_packed_conv/packed_conv1d.h
+  h_9d0b4aaac98476 1-40
+csrc/attention/kda_packed_conv/torch_adapter.cpp
+  h_9d0b4aaac98476 1-107
+tests/e2e/nightly/single_node/ops/singlecard_ops/test_kda_packed_conv.py
+  h_9d0b4aaac98476 1-76
+vllm_ascend/ops/kimi_kda.py
+  h_9d0b4aaac98476 517,539-547,563-568,884-886,918-969,993-1005
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6+huawei.3",
+  "base_commit_sha": "e9a49693d2834fdccbd01d54e6916d18a6fd95a6",
+  "prompts": {},
+  "humans": {
+    "h_9d0b4aaac98476": {
+      "author": "liao (R) <l00940005@china.huawei.com>"
+    }
+  }
+}

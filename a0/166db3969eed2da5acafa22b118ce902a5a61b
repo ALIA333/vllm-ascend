@@ -1,0 +1,14 @@
+vllm_ascend/ops/kimi_kda.py
+  h_9d0b4aaac98476 153-154
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6+huawei.3",
+  "base_commit_sha": "a0166db3969eed2da5acafa22b118ce902a5a61b",
+  "prompts": {},
+  "humans": {
+    "h_9d0b4aaac98476": {
+      "author": "liao (R) <l00940005@china.huawei.com>"
+    }
+  }
+}

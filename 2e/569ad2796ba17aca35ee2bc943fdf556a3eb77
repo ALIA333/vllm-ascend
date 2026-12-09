@@ -1,0 +1,14 @@
+csrc/attention/kda_packed_conv/packed_conv1d.asc
+  h_9d0b4aaac98476 194,462-514,550,554,562,567
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6+huawei.3",
+  "base_commit_sha": "2e569ad2796ba17aca35ee2bc943fdf556a3eb77",
+  "prompts": {},
+  "humans": {
+    "h_9d0b4aaac98476": {
+      "author": "liao (R) <l00940005@china.huawei.com>"
+    }
+  }
+}

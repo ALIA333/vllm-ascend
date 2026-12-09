@@ -1,0 +1,38 @@
+CMakeLists.txt
+  h_9d0b4aaac98476 116-118
+csrc/attention/causal_conv1d_update_packed_qkv_beta/causal_conv1d_update_packed_qkv_beta_meta.h
+  h_9d0b4aaac98476 1-20
+csrc/attention/causal_conv1d_update_packed_qkv_beta/causal_conv1d_update_packed_qkv_beta_torch_adpt.h
+  h_9d0b4aaac98476 2-3,10-11,13,16,22,31-32,36,56-58,63-65,69-73,76
+csrc/attention/causal_conv1d_update_packed_qkv_beta/op_host/CMakeLists.txt
+  h_9d0b4aaac98476 2-14
+csrc/attention/causal_conv1d_update_packed_qkv_beta/op_host/causal_conv1d_update_packed_qkv_beta_def.cpp
+  h_9d0b4aaac98476 1-46
+csrc/attention/causal_conv1d_update_packed_qkv_beta/op_host/causal_conv1d_update_packed_qkv_beta_proto.cpp
+  h_9d0b4aaac98476 1-35
+csrc/attention/causal_conv1d_update_packed_qkv_beta/op_host/causal_conv1d_update_packed_qkv_beta_tiling.cpp
+  h_9d0b4aaac98476 1-98
+csrc/attention/causal_conv1d_update_packed_qkv_beta/op_kernel/causal_conv1d_update_packed_qkv_beta_apt.cpp
+  h_9d0b4aaac98476 2,464-465,468,470-471,474-477,479-487,490
+csrc/attention/causal_conv1d_update_packed_qkv_beta/op_kernel/packed_conv1d_tiling_data.h
+  h_9d0b4aaac98476 16-27,30-33
+csrc/build_aclnn.sh
+  h_9d0b4aaac98476 177,219
+csrc/torch_binding.cpp
+  h_9d0b4aaac98476 53-55,2967-2974
+csrc/torch_binding_meta.cpp
+  h_9d0b4aaac98476 9-11,1816-1819
+tests/e2e/nightly/single_node/ops/singlecard_ops/test_causal_conv1d_update_packed_qkv_beta.py
+  h_9d0b4aaac98476 22-23,26-28,38-47,49-53,70-72,80,82,95-97,99,101-104
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6+huawei.3",
+  "base_commit_sha": "bd5d81d1875b3110864e0e07543eaee7a10cddca",
+  "prompts": {},
+  "humans": {
+    "h_9d0b4aaac98476": {
+      "author": "liao (R) <l00940005@china.huawei.com>"
+    }
+  }
+}

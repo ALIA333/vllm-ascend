@@ -1,0 +1,24 @@
+csrc/attention/causal_conv1d_update_packed_qkv_beta/op_kernel/arch22/packed_conv1d.h
+  h_9d0b4aaac98476 1-40
+csrc/attention/causal_conv1d_update_packed_qkv_beta/op_kernel/arch35/packed_conv1d.h
+  h_9d0b4aaac98476 1-117
+csrc/attention/causal_conv1d_update_packed_qkv_beta/op_kernel/causal_conv1d_update_packed_qkv_beta_apt.cpp
+  h_9d0b4aaac98476 14,16-18
+tests/e2e/nightly/single_node/ops/singlecard_ops/test_causal_conv1d_update_packed_qkv_beta.py
+  h_9d0b4aaac98476 24,46,64-65,94
+vllm_ascend/device/device_config.py
+  h_9d0b4aaac98476 51-58
+vllm_ascend/ops/kimi_kda.py
+  h_9d0b4aaac98476 37,288,350-357,549-550,939,948,950,953
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6+huawei.3",
+  "base_commit_sha": "9e07c7ec1b2ff5487d4dc29bc037568a752ee6cb",
+  "prompts": {},
+  "humans": {
+    "h_9d0b4aaac98476": {
+      "author": "liao (R) <l00940005@china.huawei.com>"
+    }
+  }
+}

@@ -1,0 +1,56 @@
+csrc/attention/attn_res_fwd/attn_res_fwd_common.h
+  h_9d0b4aaac98476 11,14,16-17,48,64
+csrc/attention/attn_res_fwd/attn_res_fwd_torch_adpt.h
+  h_9d0b4aaac98476 15-25
+csrc/attention/attn_res_fwd/op_host/CMakeLists.txt
+  h_9d0b4aaac98476 19-37
+csrc/attention/attn_res_fwd/op_host/attn_res_fwd_def.cpp
+  h_9d0b4aaac98476 2,4,7
+csrc/attention/attn_res_fwd/op_host/attn_res_fwd_infershape.cpp
+  h_9d0b4aaac98476 10-12,16-18,21
+csrc/attention/attn_res_fwd/op_host/attn_res_fwd_op_def.h
+  h_9d0b4aaac98476 1-53
+csrc/attention/attn_res_fwd/op_host/op_api/aclnn_attn_res_fwd.cpp
+  h_9d0b4aaac98476 3,42-47
+csrc/attention/attn_res_fwd/op_host/op_api/attn_res_fwd_workspace.h
+  h_9d0b4aaac98476 1-114
+csrc/attention/attn_res_fwd/op_kernel/attn_res_fwd_kernels.h
+  h_9d0b4aaac98476 1-16
+csrc/attention/attn_res_fwd_with_expert_add/attn_res_fwd_with_expert_add_meta.h
+  h_9d0b4aaac98476 1-27
+csrc/attention/attn_res_fwd_with_expert_add/attn_res_fwd_with_expert_add_torch_adpt.h
+  h_9d0b4aaac98476 1-31
+csrc/attention/attn_res_fwd_with_expert_add/op_host/CMakeLists.txt
+  h_9d0b4aaac98476 1-32
+csrc/attention/attn_res_fwd_with_expert_add/op_host/attn_res_fwd_with_expert_add_def.cpp
+  h_9d0b4aaac98476 1-7
+csrc/attention/attn_res_fwd_with_expert_add/op_host/attn_res_fwd_with_expert_add_infershape.cpp
+  h_9d0b4aaac98476 1-23
+csrc/attention/attn_res_fwd_with_expert_add/op_host/attn_res_fwd_with_expert_add_tiling_register.cpp
+  h_9d0b4aaac98476 1-60
+csrc/attention/attn_res_fwd_with_expert_add/op_host/op_api/aclnn_attn_res_fwd_with_expert_add.cpp
+  h_9d0b4aaac98476 1-119
+csrc/attention/attn_res_fwd_with_expert_add/op_host/op_api/aclnn_attn_res_fwd_with_expert_add.h
+  h_9d0b4aaac98476 1-15
+csrc/attention/attn_res_fwd_with_expert_add/op_kernel/attn_res_fwd_with_expert_add_apt.cpp
+  h_9d0b4aaac98476 15-16,18-19
+csrc/build_aclnn.sh
+  h_9d0b4aaac98476 178,220
+csrc/torch_binding.cpp
+  h_9d0b4aaac98476 55
+csrc/torch_binding_meta.cpp
+  h_9d0b4aaac98476 9
+tests/e2e/nightly/single_node/ops/singlecard_ops/test_attn_res_fwd_with_expert_add.py
+  h_9d0b4aaac98476 1-130
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6+huawei.3",
+  "base_commit_sha": "0ae912342dbe903426983bb8ce59eb4e983f5eee",
+  "prompts": {},
+  "humans": {
+    "h_9d0b4aaac98476": {
+      "author": "liao (R) <l00940005@china.huawei.com>"
+    }
+  }
+}
